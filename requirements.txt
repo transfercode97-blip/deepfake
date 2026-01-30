@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+openai
+
+python-dotenv
+pydantic
+opencv-python
+numpy
+scikit-image
